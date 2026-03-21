@@ -23,7 +23,7 @@
     "mysql": "^2.18.1",
     "react": "^18",
     "react-dom": "^18",
-    "next": "14.2.35",
+    "next": "15.5.14",
     "express": "^4.22.1"
   },
   "devDependencies": {
